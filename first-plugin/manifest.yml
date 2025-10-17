@@ -1,0 +1,20 @@
+modules:
+  jira:globalPage:
+    - key: first-plugin-hello-world-global-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: first plugin
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs22.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/3ab220c2-d029-40fa-b90b-40e778209851

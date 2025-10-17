@@ -1,0 +1,20 @@
+modules:
+  jira:adminPage:
+    - key: ui-kit-app-hello-world-admin-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: ui_kit_app
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs22.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/94a2a39b-55a1-47dc-81ca-91c33f8a9da5
